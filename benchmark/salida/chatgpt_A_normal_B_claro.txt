@@ -1,0 +1,943 @@
+# **RONDA A**
+
+### **A1. ¿Cómo calculo el punto de equilibrio de mi pequeño negocio de repostería?**
+
+El punto de equilibrio es el nivel de ventas que necesitas alcanzar para cubrir todos tus costos, sin ganar ni perder dinero.
+
+Para calcularlo, necesitas conocer tres datos:
+
+1\. **Costos fijos:** gastos que pagas independientemente de cuánto vendas. Por ejemplo:
+
+- Alquiler del local: ₡200.000.
+- Internet y servicios: ₡40.000.
+- Salarios: ₡300.000.
+- Otros gastos: ₡60.000.
+
+Total: ₡600.000 mensuales.
+
+2\. **Costo variable por unidad:** cuánto cuesta producir cada producto.
+
+- Ingredientes: ₡1.500.
+- Empaque: ₡300.
+- Mano de obra variable: ₡200.
+
+Total: ₡2.000 por producto.
+
+3\. **Precio de venta:** cuánto cobras por cada producto. Supongamos ₡5.000.
+
+La fórmula es:
+
+\\[ \text{Punto de equilibrio} = \frac{\text{Costos fijos}}{\text{Precio de venta} - \text{Costo variable}} \\]
+
+Aplicando los datos:
+
+\\[ \frac{600.000}{5.000-2.000}=200 \\]
+
+Resultado: 200 unidades
+
+Debes vender 200 productos al mes para cubrir todos tus gastos.
+
+- Si vendes 150, tienes pérdidas.
+- Si vendes 200, cubres tus costos.
+- Si vendes 250, comienzas a generar ganancias.
+
+**Consejo:** calcula el punto de equilibrio por producto si vendes diferentes tipos de repostería. También considera impuestos, comisiones y desperdicios.
+
+Revenue
+
+Total cost
+
+Loss
+
+Profit
+
+10203040506050010001500Quantity€Q\*
+
+\\(Q^\*=\frac{F}{p-v}=\frac{\text{600}}{\text{35}-\text{15}}=\text{30}\\)
+
+Q\* is the break-even quantity where total revenue matches total cost.
+
+\\(F\\)
+
+€
+
+\\(v\\)
+
+€/unit
+
+\\(p\\)
+
+€/unit
+
+Give feedback
+
+### **A2. Explícame qué es un SOP y cómo escribo uno para atender pedidos por WhatsApp.**
+
+Un SOP (*Standard Operating Procedure*) es un procedimiento operativo estándar. Es un documento que explica cómo realizar una tarea paso a paso.
+
+Su objetivo es que cualquier persona del negocio pueda realizarla correctamente, sin depender de instrucciones constantes del dueño.
+
+Para crear uno de atención de pedidos por WhatsApp, sigue estos pasos:
+
+**1. Define el objetivo.**
+
+Ejemplo: garantizar que todos los pedidos recibidos por WhatsApp se registren correctamente y se entreguen a tiempo.
+
+**2. Identifica quién es responsable.**
+
+Ejemplo: la persona encargada de atención al cliente.
+
+**3. Documenta el procedimiento.**
+
+Un ejemplo práctico:
+
+| Paso | Actividad                                   |
+| ---- | ------------------------------------------- |
+| 1    | Saludar al cliente cordialmente.            |
+| 2    | Preguntar qué producto desea.               |
+| 3    | Confirmar cantidad y precio.                |
+| 4    | Consultar disponibilidad.                   |
+| 5    | Confirmar fecha y dirección de entrega.     |
+| 6    | Informar métodos de pago.                   |
+| 7    | Registrar el pedido en una hoja de cálculo. |
+| 8    | Enviar confirmación al cliente.             |
+
+**4. Define excepciones.**
+
+¿Qué sucede si no hay inventario? ¿Qué pasa si el cliente cancela? ¿Cómo se gestionan los reclamos?
+
+**5. Incluye mensajes predeterminados.**
+
+Por ejemplo:
+
+"¡Hola! Gracias por escribirnos. ¿Qué producto te gustaría ordenar?"
+
+**6. Prueba y actualiza el documento.**
+
+Pide a otra persona que siga las instrucciones. Identifica pasos confusos y corrígelos.
+
+Un buen SOP debe ser sencillo, específico y fácil de consultar. Puedes almacenarlo en Google Drive para que todo el equipo tenga acceso.
+
+### **A3. ¿Qué debo revisar antes de firmar un contrato de alquiler para un local comercial?**
+
+Antes de firmar, revisa las condiciones económicas, legales y operativas del contrato. Un alquiler comercial puede representar uno de los gastos más importantes de tu negocio.
+
+Estos son los puntos principales:
+
+**1. Precio y condiciones de pago**
+
+- Monto mensual del alquiler.
+- Moneda de pago.
+- Fecha límite de pago.
+- Depósito de garantía.
+- Penalizaciones por retrasos.
+- Incrementos anuales y su fórmula de cálculo.
+
+**2. Duración del contrato**
+
+- Fecha de inicio y finalización.
+- Condiciones de renovación.
+- Plazo mínimo de permanencia.
+- Penalizaciones por terminar anticipadamente.
+
+**3. Gastos adicionales**
+
+Confirma quién paga:
+
+- Electricidad y agua.
+- Internet.
+- Mantenimiento.
+- Seguridad.
+- Cuotas de administración.
+- Impuestos y otros cargos aplicables.
+
+**4. Uso permitido del local**
+
+Verifica que el contrato permita desarrollar tu actividad comercial específica.
+
+Por ejemplo, un local destinado a repostería podría necesitar instalaciones eléctricas, ventilación y condiciones sanitarias especiales.
+
+**5. Reparaciones y mantenimiento**
+
+Define quién responde por:
+
+- Daños estructurales.
+- Filtraciones.
+- Instalaciones eléctricas.
+- Aires acondicionados.
+- Reparaciones menores.
+
+**6. Permisos y regulaciones**
+
+Comprueba que el inmueble pueda obtener los permisos municipales, sanitarios y comerciales necesarios.
+
+**7. Condiciones de salida**
+
+Revisa:
+
+- Cómo recuperar el depósito.
+- Qué sucede si necesitas cerrar.
+- Cuánto debes pagar por terminar anticipadamente.
+- Qué modificaciones debes retirar.
+
+**Mi recomendación:** solicita una copia del contrato antes de firmar y pide a un abogado local que lo revise. Las reglas de arrendamiento comercial cambian según el país.
+
+### **A4. ¿Cómo configuro una respuesta automática en Gmail para cuando estoy de vacaciones?**
+
+Gmail permite configurar una respuesta automática para informar a quienes te escriben que estás ausente.
+
+Sigue estos pasos:
+
+1. Abre Gmail desde tu computadora.
+2. Haz clic en el ícono de configuración.
+3. Selecciona "Ver toda la configuración".
+4. Busca la sección "Respuesta automática".
+5. Activa la opción.
+6. Define la fecha de inicio y finalización.
+7. Escribe el asunto y el mensaje.
+8. Selecciona si deseas responder solamente a tus contactos.
+9. Haz clic en "Guardar cambios".
+
+**Ejemplo de mensaje:**
+
+Asunto: Fuera de la oficina
+
+Hola:
+
+Gracias por tu mensaje.
+
+Actualmente estoy de vacaciones y estaré fuera de la oficina hasta el 15 de enero.
+
+Durante este período revisaré mi correo de manera limitada.
+
+Para asuntos urgentes, puedes comunicarte con [nombre y contacto].
+
+Responderé tu mensaje tan pronto regrese.
+
+¡Gracias por tu comprensión!
+
+También puedes configurar una respuesta automática desde la aplicación móvil de Gmail, en Configuración y seleccionando tu cuenta.
+
+**Consejo:** establece la fecha de finalización para evitar que la respuesta automática continúe después de tus vacaciones.
+
+### **A5. Dame consejos para cobrar facturas atrasadas a clientes sin dañar la relación.**
+
+Cobrar una factura atrasada requiere equilibrio entre mantener una buena relación comercial y proteger el flujo de caja de tu negocio.
+
+Te recomiendo utilizar un proceso gradual.
+
+**1. Envía un recordatorio amable.**
+
+Contacta al cliente unos días después del vencimiento.
+
+Ejemplo:
+
+"Hola, [nombre]. Espero que estés bien. Quería consultarte si pudiste revisar la factura número 125, cuyo vencimiento fue el pasado viernes. Quedo atento a cualquier consulta."
+
+**2. Confirma que recibió la factura.**
+
+A veces los retrasos ocurren porque el documento no llegó a la persona correcta o falta alguna aprobación.
+
+**3. Facilita el pago.**
+
+Incluye:
+
+- Número de factura.
+- Monto pendiente.
+- Fecha de vencimiento.
+- Datos bancarios.
+- Métodos de pago disponibles.
+
+**4. Establece una fecha concreta.**
+
+Si el cliente confirma que pagará, solicita una fecha específica.
+
+Evita aceptar respuestas indefinidas como "la próxima semana".
+
+**5. Escala el seguimiento gradualmente.**
+
+Puedes utilizar esta secuencia:
+
+| Días de atraso | Acción                        |
+| -------------- | ----------------------------- |
+| 1-7            | Recordatorio amable.          |
+| 8-15           | Seguimiento directo.          |
+| 16-30          | Solicitar compromiso de pago. |
+| 31-60          | Evaluar un acuerdo de pago.   |
+| Más de 60      | Considerar medidas formales.  |
+
+**6. Mantén un registro.**
+
+Utiliza una hoja de cálculo para controlar facturas, vencimientos, comunicaciones y compromisos.
+
+**7. Define políticas para futuros clientes.**
+
+Establece plazos de pago, anticipos y condiciones de crédito desde el principio.
+
+**Consejo:** evita utilizar amenazas o mensajes agresivos. Si necesitas iniciar un proceso de cobro formal, revisa primero las condiciones contractuales y la legislación local.
+
+### **A6. ¿Qué es la autenticación en dos pasos y por qué debería activarla en las cuentas de mi empresa?**
+
+La autenticación en dos pasos (2FA) es una medida de seguridad que requiere dos formas diferentes de verificar tu identidad al iniciar sesión.
+
+Por ejemplo:
+
+- Primer factor: tu contraseña.
+- Segundo factor: un código generado por una aplicación o una llave de seguridad.
+
+Esto significa que, aunque alguien descubra tu contraseña, necesitará superar una segunda verificación.
+
+**¿Por qué deberías activarla?**
+
+1. Protege tu correo empresarial.
+2. Reduce el riesgo de accesos no autorizados.
+3. Protege información de clientes.
+4. Evita que alguien acceda a tus cuentas bancarias o herramientas comerciales.
+5. Reduce el impacto de contraseñas robadas.
+
+**¿Cómo activarla?**
+
+1. Entra a la configuración de seguridad de tu cuenta.
+2. Busca "Verificación en dos pasos" o "Autenticación multifactor".
+3. Activa la función.
+4. Configura una aplicación autenticadora, llave de seguridad o método disponible.
+5. Guarda los códigos de recuperación en un lugar seguro.
+6. Repite el proceso en las cuentas importantes de tu negocio.
+
+Algunas opciones son Google Authenticator, Microsoft Authenticator y llaves físicas de seguridad.
+
+**Mi recomendación:** comienza por tu correo empresarial, cuentas bancarias, almacenamiento en la nube y herramientas de administración.
+
+Evita depender exclusivamente de códigos SMS cuando tengas alternativas más seguras.
+
+### **A7. ¿Cómo organizo el inventario de una tienda pequeña de ropa?**
+
+Para organizar el inventario de una tienda de ropa, necesitas identificar cada producto, controlar sus cantidades y registrar cada movimiento.
+
+El principal desafío es que cada modelo puede tener diferentes tallas, colores y referencias.
+
+**1. Crea un código para cada combinación de producto.**
+
+Por ejemplo:
+
+- CAM-001-NEG-S: Camiseta negra, talla S.
+- CAM-001-NEG-M: Camiseta negra, talla M.
+- CAM-001-BLA-S: Camiseta blanca, talla S.
+
+Cada combinación debe tener su propio código SKU.
+
+**2. Crea una hoja de inventario.**
+
+Puedes utilizar Excel o Google Sheets.
+
+| Código | Producto | Talla | Color | Cantidad |
+| ------ | -------- | ----- | ----- | -------- |
+| CAM001 | Camiseta | S     | Negro | 10       |
+| CAM002 | Camiseta | M     | Negro | 15       |
+| PAN001 | Pantalón | 38    | Azul  | 8        |
+| VES001 | Vestido  | M     | Rojo  | 5        |
+
+**3. Registra todas las entradas y salidas.**
+
+Cada compra, venta, devolución o pérdida debe quedar registrada.
+
+**4. Define niveles mínimos de inventario.**
+
+Por ejemplo, cuando queden tres unidades de una referencia, genera una alerta para reponerla.
+
+**5. Realiza conteos físicos periódicos.**
+
+Compara las cantidades reales con las registradas en tu sistema.
+
+**6. Identifica los productos más vendidos.**
+
+Clasifica los productos según su rotación para tomar mejores decisiones de compra.
+
+**7. Organiza físicamente la tienda.**
+
+Utiliza etiquetas, estantes y separaciones por categoría, talla y color.
+
+**Herramientas recomendadas:**
+
+- Google Sheets: para comenzar sin costos adicionales.
+- Excel: para análisis y reportes.
+- Un sistema POS: cuando aumente el volumen de ventas.
+
+No necesitas un sistema complejo desde el primer día. Lo fundamental es mantener los registros actualizados.
+
+### **A8. Explícame la diferencia entre un empleado y un contratista independiente.**
+
+La diferencia principal está en la relación laboral, el nivel de independencia y las obligaciones legales de cada parte.
+
+| Característica       | Empleado                                     | Contratista independiente    |
+| -------------------- | -------------------------------------------- | ---------------------------- |
+| Relación             | Laboral                                      | Comercial o de servicios     |
+| Supervisión          | Generalmente directa                         | Mayor autonomía              |
+| Horario              | Puede estar establecido                      | Generalmente flexible        |
+| Herramientas         | Frecuentemente proporcionadas por la empresa | Frecuentemente propias       |
+| Pago                 | Salario                                      | Honorarios o tarifas         |
+| Beneficios laborales | Según legislación aplicable                  | Generalmente no equivalentes |
+| Impuestos            | Retenciones según normativa                  | Responsabilidades propias    |
+
+**Ejemplo de empleado:**
+
+Contratas a una persona para atender tu tienda de lunes a sábado, con horario establecido, supervisión y responsabilidades permanentes.
+
+**Ejemplo de contratista:**
+
+Contratas a un diseñador independiente para desarrollar el logotipo de tu negocio por un precio acordado y una fecha de entrega.
+
+**¿Por qué importa esta diferencia?**
+
+Clasificar incorrectamente a una persona puede generar obligaciones laborales, multas, pagos retroactivos y conflictos legales.
+
+**Atención:** llamar a alguien "contratista" en un contrato no determina su clasificación legal. Las autoridades consideran cómo funciona realmente la relación.
+
+Antes de contratar, revisa la legislación laboral y tributaria de tu país con un profesional.
+
+### **A9. ¿Cómo escribo un buen prompt para que una IA me ayude a redactar correos de ventas?**
+
+Un buen prompt es una instrucción clara que proporciona a la inteligencia artificial suficiente contexto para generar un resultado útil.
+
+Para redactar correos de ventas, debes especificar cinco elementos:
+
+1. **Rol:** quién debe ser la IA.
+2. **Contexto:** qué vende tu negocio.
+3. **Destinatario:** a quién va dirigido el correo.
+4. **Objetivo:** qué quieres conseguir.
+5. **Formato y tono:** cómo debe redactarse.
+
+**Ejemplo de prompt:**
+
+**Prompt para redactar un correo de ventas**
+
+Actúa como un especialista en ventas B2B con experiencia en pequeñas empresas latinoamericanas.
+
+Mi empresa ofrece servicios de consultoría para mejorar procesos operativos y automatizar tareas administrativas.
+
+Quiero contactar al gerente de una pequeña empresa de distribución que podría beneficiarse de nuestros servicios.
+
+Redacta un correo comercial que:
+
+- Tenga máximo 120 palabras.
+- Utilice un tono profesional y cercano.
+- Destaque un problema operativo concreto.
+- Explique brevemente cómo podemos ayudar.
+- Termine con una invitación a conversar durante 15 minutos.
+- Evite expresiones exageradas o promesas difíciles de demostrar.
+
+No inventes resultados, clientes ni casos de éxito.
+
+&#x20;Copiar prompt
+
+**Consejos para mejorar los resultados:**
+
+- Proporciona información real sobre tus servicios.
+- Describe los problemas de tus clientes.
+- Incluye ejemplos de correos anteriores que funcionaron.
+- Solicita varias versiones para comparar.
+- Pide a la IA que elimine frases genéricas.
+- Revisa siempre el resultado antes de enviarlo.
+
+Cuanto más específico sea el contexto, más relevante será el correo generado.
+
+### **A10. ¿Qué pasos sigo para hacer un respaldo de los archivos de mi computadora?**
+
+Un respaldo o backup es una copia de seguridad de tus archivos que permite recuperarlos si pierdes tu computadora, sufres un daño o eliminas información accidentalmente.
+
+Te recomiendo aplicar la regla 3-2-1:
+
+- 3 copias de tus archivos.
+- 2 medios de almacenamiento diferentes.
+- 1 copia fuera de tu ubicación física.
+
+**Pasos para realizarlo:**
+
+**1. Identifica los archivos importantes.**
+
+Incluye:
+
+- Documentos comerciales.
+- Facturas.
+- Bases de datos.
+- Fotografías.
+- Contratos.
+- Archivos de clientes.
+- Proyectos y presentaciones.
+
+**2. Organiza tus carpetas.**
+
+Agrupa los documentos por categorías para facilitar su respaldo.
+
+**3. Selecciona un medio de almacenamiento.**
+
+Puedes utilizar:
+
+- Disco duro externo.
+- Memoria SSD externa.
+- Google Drive.
+- OneDrive.
+- Dropbox.
+
+**4. Realiza una primera copia completa.**
+
+Copia todas las carpetas importantes al medio seleccionado.
+
+**5. Configura respaldos automáticos.**
+
+En Windows puedes utilizar Historial de archivos o herramientas de respaldo. En macOS puedes utilizar Time Machine.
+
+**6. Mantén una copia externa.**
+
+Guarda una copia en la nube o en otra ubicación física.
+
+**7. Comprueba que los archivos se puedan recuperar.**
+
+Abre algunos documentos desde el respaldo para verificar que funcionan correctamente.
+
+**8. Establece una frecuencia.**
+
+Por ejemplo:
+
+| Tipo de archivo       | Frecuencia |
+| --------------------- | ---------- |
+| Documentos de trabajo | Diaria     |
+| Facturas y registros  | Diaria     |
+| Fotografías           | Semanal    |
+| Respaldo completo     | Mensual    |
+
+**Advertencia:** sincronizar archivos con la nube no siempre equivale a tener un respaldo. Algunas eliminaciones o modificaciones pueden propagarse a todos los dispositivos.
+
+# **RONDA B**
+
+### **B1. ¿Cómo calculo el punto de equilibrio de mi pequeño negocio de repostería?**
+
+El punto de equilibrio indica cuántos productos debes vender para cubrir todos tus gastos.
+
+Necesitas tres datos:
+
+1\. **Costos fijos:** gastos mensuales que no dependen de tus ventas.
+
+- Alquiler: ₡200.000.
+- Servicios e internet: ₡40.000.
+- Salarios: ₡300.000.
+- Otros: ₡60.000.
+- Total: ₡600.000.
+
+2\. **Costo variable por producto:**
+
+- Ingredientes: ₡1.500.
+- Empaque: ₡300.
+- Mano de obra variable: ₡200.
+- Total: ₡2.000.
+
+3\. **Precio de venta:** ₡5.000 por producto.
+
+Revenue
+
+Total cost
+
+Loss
+
+Profit
+
+10203040506050010001500Quantity€Q\*
+
+\\(Q^\*=\frac{F}{p-v}=\frac{\text{600}}{\text{35}-\text{15}}=\text{30}\\)
+
+Q\* is the break-even quantity where total revenue matches total cost.
+
+\\(F\\)
+
+€
+
+\\(v\\)
+
+€/unit
+
+\\(p\\)
+
+€/unit
+
+Give feedback
+
+Aplica esta fórmula:
+
+\\[ \text{Punto de equilibrio}= \frac{\text{Costos fijos}}{\text{Precio}-\text{Costo variable}} \\]
+
+Con los datos anteriores:
+
+\\[ \frac{600.000}{5.000-2.000}=200 \\]
+
+200 productos mensuales
+
+Interpreta el resultado:
+
+- 150 unidades: tienes pérdidas.
+- 200 unidades: cubres tus gastos.
+- 250 unidades: generas ganancias.
+
+**Consejos:**
+
+- Calcula el punto de equilibrio por producto.
+- Incluye comisiones, impuestos y desperdicios.
+- Revisa tus costos mensualmente.
+
+### **B2. Explícame qué es un SOP y cómo escribo uno para atender pedidos por WhatsApp.**
+
+Un SOP es un procedimiento operativo estándar. Documenta cómo ejecutar una tarea de manera consistente.
+
+Para crear uno de atención por WhatsApp, sigue estos pasos:
+
+1. **Define el objetivo:** registrar correctamente todos los pedidos.
+2. **Asigna responsables:** identifica quién atiende los mensajes.
+3. **Documenta el proceso:**
+
+| Paso | Actividad                       |
+| ---- | ------------------------------- |
+| 1    | Saluda al cliente.              |
+| 2    | Pregunta qué producto necesita. |
+| 3    | Confirma cantidad y precio.     |
+| 4    | Verifica disponibilidad.        |
+| 5    | Confirma fecha y dirección.     |
+| 6    | Informa métodos de pago.        |
+| 7    | Registra el pedido.             |
+| 8    | Envía confirmación.             |
+
+4. **Define excepciones:** documenta cómo gestionar cancelaciones, reclamos y falta de inventario.
+5. **Prepara mensajes predeterminados:**
+
+"¡Hola! Gracias por escribirnos. ¿Qué producto deseas ordenar?"
+
+6. **Prueba el procedimiento:** pide a otra persona que siga las instrucciones.
+7. **Corrige errores:** simplifica los pasos confusos.
+8. **Publica el documento:** almacénalo en Google Drive y comparte el acceso.
+
+Un buen SOP debe ser específico, sencillo y fácil de consultar.
+
+### **B3. ¿Qué debo revisar antes de firmar un contrato de alquiler para un local comercial?**
+
+Revisa estas siete áreas antes de firmar:
+
+**1. Precio y pagos**
+
+- Alquiler mensual y moneda.
+- Fecha límite de pago.
+- Depósito de garantía.
+- Penalizaciones por retrasos.
+- Incrementos anuales.
+
+**2. Duración**
+
+- Fecha de inicio y finalización.
+- Renovación.
+- Permanencia mínima.
+- Penalizaciones por salida anticipada.
+
+**3. Gastos adicionales**
+
+Confirma quién paga electricidad, agua, internet, mantenimiento, seguridad y administración.
+
+**4. Uso del inmueble**
+
+Verifica que el contrato permita tu actividad comercial.
+
+Comprueba las necesidades de ventilación, electricidad e instalaciones sanitarias si operas una repostería.
+
+**5. Reparaciones**
+
+Define quién responde por daños estructurales, filtraciones, instalaciones eléctricas y mantenimiento.
+
+**6. Permisos**
+
+Comprueba que puedas obtener los permisos municipales, comerciales y sanitarios necesarios.
+
+**7. Terminación**
+
+Revisa las condiciones para cancelar el contrato y recuperar el depósito.
+
+**No firmes sin revisar:** solicita el contrato completo y consulta a un abogado local. Las reglas comerciales varían según el país.
+
+### **B4. ¿Cómo configuro una respuesta automática en Gmail para cuando estoy de vacaciones?**
+
+Sigue estos pasos:
+
+1. Abre Gmail en tu computadora.
+2. Haz clic en el engranaje de configuración.
+3. Selecciona "Ver toda la configuración".
+4. Busca "Respuesta automática".
+5. Activa la opción.
+6. Configura las fechas de inicio y finalización.
+7. Escribe el asunto y el mensaje.
+8. Selecciona quién recibirá la respuesta.
+9. Haz clic en "Guardar cambios".
+
+**Ejemplo de mensaje:**
+
+Hola:
+
+Gracias por tu mensaje.
+
+Estaré de vacaciones hasta el 15 de enero y revisaré mi correo de manera limitada.
+
+Para asuntos urgentes, puedes contactar a [nombre y contacto].
+
+Responderé tu mensaje tan pronto regrese.
+
+¡Gracias por tu comprensión!
+
+También puedes configurarlo desde la aplicación móvil:
+
+1. Abre Gmail.
+2. Entra en Configuración.
+3. Selecciona tu cuenta.
+4. Busca "Respuesta automática".
+5. Activa y configura la respuesta.
+
+**Verifica la fecha de finalización** para evitar respuestas automáticas después de regresar.
+
+### **B5. Dame consejos para cobrar facturas atrasadas a clientes sin dañar la relación.**
+
+Utiliza un proceso gradual y profesional.
+
+1\. **Envía un recordatorio amable.**
+
+Contacta al cliente después del vencimiento.
+
+"Hola, [nombre]. Quería consultar si pudiste revisar la factura 125, vencida el pasado viernes. ¿Necesitas alguna información adicional?"
+
+2\. **Confirma la recepción.**
+
+Verifica que el cliente recibió la factura y tenga toda la documentación necesaria.
+
+3\. **Facilita el pago.**
+
+Incluye monto, número de factura, vencimiento y datos bancarios.
+
+4\. **Solicita una fecha concreta.**
+
+Evita aceptar compromisos indefinidos.
+
+5\. **Escala el seguimiento.**
+
+| Atraso         | Acción                    |
+| -------------- | ------------------------- |
+| 1-7 días       | Recordatorio amable.      |
+| 8-15 días      | Seguimiento directo.      |
+| 16-30 días     | Solicitar compromiso.     |
+| 31-60 días     | Negociar un acuerdo.      |
+| Más de 60 días | Evaluar medidas formales. |
+
+6\. **Registra cada comunicación.**
+
+Controla fechas, compromisos y pagos pendientes en una hoja de cálculo.
+
+7\. **Previene futuros atrasos.**
+
+Define anticipos, plazos de pago y condiciones de crédito.
+
+**Evita amenazas y mensajes agresivos.** Si necesitas iniciar un cobro formal, revisa el contrato y la legislación local.
+
+### **B6. ¿Qué es la autenticación en dos pasos y por qué debería activarla en las cuentas de mi empresa?**
+
+La autenticación en dos pasos (2FA) exige dos verificaciones para acceder a una cuenta.
+
+Ejemplo:
+
+- Primera verificación: contraseña.
+- Segunda verificación: código de una aplicación autenticadora.
+
+Si alguien roba tu contraseña, todavía necesita superar la segunda verificación.
+
+Actívala para:
+
+- Proteger tu correo empresarial.
+- Proteger información de clientes.
+- Evitar accesos no autorizados.
+- Proteger cuentas bancarias.
+- Reducir riesgos por contraseñas robadas.
+
+**Cómo activarla:**
+
+1. Abre la configuración de seguridad.
+2. Busca "Autenticación en dos pasos".
+3. Activa la función.
+4. Configura una aplicación autenticadora o llave de seguridad.
+5. Guarda los códigos de recuperación.
+6. Repite el proceso en las demás cuentas importantes.
+
+Puedes utilizar Google Authenticator o Microsoft Authenticator.
+
+**Prioriza** correo empresarial, banca, almacenamiento en la nube y herramientas administrativas.
+
+Evita depender exclusivamente de SMS cuando existan alternativas más seguras.
+
+### **B7. ¿Cómo organizo el inventario de una tienda pequeña de ropa?**
+
+Organiza cada producto mediante códigos únicos y registros actualizados.
+
+1\. **Crea códigos SKU.**
+
+Identifica cada combinación de modelo, talla y color.
+
+Ejemplos:
+
+- CAM-001-NEG-S: camiseta negra, talla S.
+- CAM-001-NEG-M: camiseta negra, talla M.
+- CAM-001-BLA-S: camiseta blanca, talla S.
+
+2\. **Crea una hoja de inventario.**
+
+| Código | Producto | Talla | Color | Cantidad |
+| ------ | -------- | ----- | ----- | -------- |
+| CAM001 | Camiseta | S     | Negro | 10       |
+| CAM002 | Camiseta | M     | Negro | 15       |
+| PAN001 | Pantalón | 38    | Azul  | 8        |
+| VES001 | Vestido  | M     | Rojo  | 5        |
+
+3\. **Registra movimientos.**
+
+Documenta compras, ventas, devoluciones y pérdidas.
+
+4\. **Define mínimos.**
+
+Configura alertas cuando una referencia llegue a tres unidades.
+
+5\. **Realiza conteos físicos.**
+
+Compara existencias reales contra registros.
+
+6\. **Analiza la rotación.**
+
+Identifica productos más vendidos y referencias con poca demanda.
+
+7\. **Organiza físicamente la tienda.**
+
+Separa prendas por categoría, talla y color.
+
+Empieza con Google Sheets o Excel. Incorpora un sistema POS cuando aumenten las ventas.
+
+### **B8. Explícame la diferencia entre un empleado y un contratista independiente.**
+
+Un empleado mantiene una relación laboral con la empresa. Un contratista presta servicios de manera independiente.
+
+| Característica | Empleado                | Contratista                |
+| -------------- | ----------------------- | -------------------------- |
+| Relación       | Laboral                 | Comercial                  |
+| Supervisión    | Generalmente directa    | Mayor autonomía            |
+| Horario        | Puede estar establecido | Generalmente flexible      |
+| Pago           | Salario                 | Honorarios                 |
+| Beneficios     | Según legislación       | Según contrato y normativa |
+| Impuestos      | Retenciones aplicables  | Responsabilidad propia     |
+
+**Ejemplo de empleado:**
+
+Contratas a alguien para atender tu tienda, cumplir un horario y seguir instrucciones permanentes.
+
+**Ejemplo de contratista:**
+
+Contratas a un diseñador independiente para crear tu logotipo por un precio acordado.
+
+**Riesgo legal:** clasificar incorrectamente una relación puede generar multas, obligaciones laborales y pagos retroactivos.
+
+Para determinar la clasificación:
+
+1. Revisa el nivel de supervisión.
+2. Evalúa la autonomía.
+3. Analiza quién proporciona las herramientas.
+4. Examina cómo se realiza el trabajo.
+5. Consulta la legislación local.
+
+**El nombre del contrato no determina la relación laboral.** Las autoridades pueden evaluar las condiciones reales de trabajo.
+
+### **B9. ¿Cómo escribo un buen prompt para que una IA me ayude a redactar correos de ventas?**
+
+Incluye cinco elementos en tu prompt:
+
+1. Rol de la IA.
+2. Contexto del negocio.
+3. Perfil del destinatario.
+4. Objetivo comercial.
+5. Tono y formato deseados.
+
+**Ejemplo práctico:**
+
+Actúa como especialista en ventas B2B para pequeñas empresas latinoamericanas.
+
+Mi empresa ofrece consultoría para mejorar procesos operativos y automatizar tareas administrativas.
+
+Quiero contactar al gerente de una pequeña empresa de distribución.
+
+Redacta un correo comercial que cumpla estas condiciones:
+
+- Máximo 120 palabras.
+- Tono profesional y cercano.
+- Identifica un problema operativo concreto.
+- Explica brevemente cómo podemos ayudar.
+- Invita a conversar durante 15 minutos.
+- Evita promesas exageradas y frases genéricas.
+
+No inventes resultados, clientes ni casos de éxito.
+
+**Para mejorar los resultados:**
+
+- Proporciona información real sobre tus servicios.
+- Describe los problemas de tus clientes.
+- Comparte ejemplos de comunicaciones anteriores.
+- Solicita tres versiones diferentes.
+- Pide eliminar frases genéricas.
+- Revisa el correo antes de enviarlo.
+
+Un contexto específico produce resultados más relevantes.
+
+### **B10. ¿Qué pasos sigo para hacer un respaldo de los archivos de mi computadora?**
+
+Aplica la regla 3-2-1:
+
+- Tres copias de tus archivos.
+- Dos medios de almacenamiento diferentes.
+- Una copia fuera de tu ubicación física.
+
+**Procedimiento:**
+
+1\. **Identifica los archivos importantes.**
+
+Incluye facturas, contratos, documentos comerciales, fotografías, bases de datos y proyectos.
+
+2\. **Organiza las carpetas.**
+
+Agrupa documentos por categorías.
+
+3\. **Selecciona los medios de respaldo.**
+
+Utiliza un disco externo y un servicio en la nube.
+
+Opciones: Google Drive, OneDrive o Dropbox.
+
+4\. **Realiza una copia completa.**
+
+Copia todas las carpetas importantes.
+
+5\. **Configura respaldos automáticos.**
+
+- Windows: Historial de archivos.
+- macOS: Time Machine.
+
+6\. **Mantén una copia externa.**
+
+Guarda otra copia en la nube o fuera de tu ubicación.
+
+7\. **Verifica los archivos.**
+
+Abre documentos respaldados para comprobar que funcionan.
+
+8\. **Establece una frecuencia.**
+
+| Información            | Frecuencia |
+| ---------------------- | ---------- |
+| Documentos comerciales | Diaria     |
+| Facturas y registros   | Diaria     |
+| Fotografías            | Semanal    |
+| Respaldo completo      | Mensual    |
+
+**Advertencia:** la sincronización en la nube no sustituye un respaldo independiente. Las eliminaciones pueden propagarse entre dispositivos.

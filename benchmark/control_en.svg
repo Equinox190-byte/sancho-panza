@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530" font-family="Manrope, 'Segoe UI', system-ui, sans-serif" role="img" aria-label="Answer savings: plain brevity vs Sancho Panza">
+<rect width="960" height="530" fill="#fff"/>
+<text x="32" y="46" font-family="Poppins, 'Segoe UI', system-ui, sans-serif" font-size="23" font-weight="700" fill="#2e2e2e">Answer savings: plain brevity vs Sancho Panza</text>
+<text x="32" y="72" font-size="14" fill="#6f6f6f">Answer tokens vs the normal answer, in Spanish. 10 business questions.</text>
+<rect x="32" y="92" width="14" height="14" rx="3" fill="#008566"/><text x="52" y="104" font-size="13.5" fill="#2e2e2e">&quot;Responde breve y directo&quot;</text>
+<rect x="269.20000000000005" y="92" width="14" height="14" rx="3" fill="#c93a36"/><text x="289.20000000000005" y="104" font-size="13.5" fill="#2e2e2e">Sancho Panza (prompts/salida.md)</text>
+<line x1="170.0" y1="152" x2="170.0" y2="450" stroke="#e7e0d3"/>
+<text x="170.0" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">0</text>
+<line x1="243.8" y1="152" x2="243.8" y2="450" stroke="#e7e0d3"/>
+<text x="243.8" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−10 %</text>
+<line x1="317.5" y1="152" x2="317.5" y2="450" stroke="#e7e0d3"/>
+<text x="317.5" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−20 %</text>
+<line x1="391.2" y1="152" x2="391.2" y2="450" stroke="#e7e0d3"/>
+<text x="391.2" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−30 %</text>
+<line x1="465.0" y1="152" x2="465.0" y2="450" stroke="#e7e0d3"/>
+<text x="465.0" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−40 %</text>
+<line x1="538.8" y1="152" x2="538.8" y2="450" stroke="#e7e0d3"/>
+<text x="538.8" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−50 %</text>
+<line x1="612.5" y1="152" x2="612.5" y2="450" stroke="#e7e0d3"/>
+<text x="612.5" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−60 %</text>
+<line x1="686.2" y1="152" x2="686.2" y2="450" stroke="#e7e0d3"/>
+<text x="686.2" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−70 %</text>
+<line x1="760.0" y1="152" x2="760.0" y2="450" stroke="#e7e0d3"/>
+<text x="760.0" y="144" font-size="12" fill="#6f6f6f" text-anchor="middle">−80 %</text>
+<text x="32" y="201.0" font-size="17" font-weight="700" fill="#2e2e2e">Gemini</text>
+<path d="M170,170 h510.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-510.4 z" fill="#008566"/>
+<text x="692.4" y="186" font-size="15" font-weight="800" fill="#2e2e2e">−70 %</text>
+<path d="M170,198 h326.2 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-326.2 z" fill="#c93a36"/>
+<text x="508.2" y="214" font-size="15" font-weight="800" fill="#2e2e2e">−45 %</text>
+<text x="32" y="291.0" font-size="17" font-weight="700" fill="#2e2e2e">ChatGPT</text>
+<path d="M170,260 h424.1 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-424.1 z" fill="#008566"/>
+<text x="606.1" y="276" font-size="15" font-weight="800" fill="#2e2e2e">−58 %</text>
+<path d="M170,288 h328.2 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-328.2 z" fill="#c93a36"/>
+<text x="510.2" y="304" font-size="15" font-weight="800" fill="#2e2e2e">−45 %</text>
+<text x="32" y="381.0" font-size="17" font-weight="700" fill="#2e2e2e">Claude</text>
+<text x="178" y="366" font-size="12.5" fill="#6f6f6f">not measured</text>
+<path d="M170,378 h253.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-253.9 z" fill="#c93a36"/>
+<text x="435.9" y="394" font-size="15" font-weight="800" fill="#2e2e2e">−35 %</text>
+<text x="32" y="482" font-size="12.5" font-weight="600" fill="#2e2e2e">Essential content kept (Gemini, author's check): brief 87 %, Sancho Panza 96 %, normal 98 %.</text>
+<text x="32" y="506" font-size="12" fill="#6f6f6f">Tokenizer o200k_base. Gemini and ChatGPT: one fresh chat with all three rounds. Claude: separate sessions, no brief round.</text></svg>

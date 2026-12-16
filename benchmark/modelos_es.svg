@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 442" width="960" height="442" font-family="Manrope, 'Segoe UI', system-ui, sans-serif" role="img" aria-label="Ahorro en respuestas, por modelo">
+<rect width="960" height="442" fill="#fff"/>
+<text x="32" y="48" font-family="Poppins, 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" fill="#2e2e2e">Ahorro en respuestas, por modelo</text>
+<text x="32" y="76" font-size="14" fill="#6f6f6f">Tokens de respuesta con el prompt de salida frente a la respuesta normal, en español. 10 preguntas de negocio.</text>
+<line x1="170.0" y1="130" x2="170.0" y2="382" stroke="#e7e0d3"/>
+<text x="170.0" y="122" font-size="12" fill="#6f6f6f" text-anchor="middle">0</text>
+<line x1="268.3" y1="130" x2="268.3" y2="382" stroke="#e7e0d3"/>
+<text x="268.3" y="122" font-size="12" fill="#6f6f6f" text-anchor="middle">−10 %</text>
+<line x1="366.7" y1="130" x2="366.7" y2="382" stroke="#e7e0d3"/>
+<text x="366.7" y="122" font-size="12" fill="#6f6f6f" text-anchor="middle">−20 %</text>
+<line x1="465.0" y1="130" x2="465.0" y2="382" stroke="#e7e0d3"/>
+<text x="465.0" y="122" font-size="12" fill="#6f6f6f" text-anchor="middle">−30 %</text>
+<line x1="563.3" y1="130" x2="563.3" y2="382" stroke="#e7e0d3"/>
+<text x="563.3" y="122" font-size="12" fill="#6f6f6f" text-anchor="middle">−40 %</text>
+<line x1="661.7" y1="130" x2="661.7" y2="382" stroke="#e7e0d3"/>
+<text x="661.7" y="122" font-size="12" fill="#6f6f6f" text-anchor="middle">−50 %</text>
+<line x1="760.0" y1="130" x2="760.0" y2="382" stroke="#e7e0d3"/>
+<text x="760.0" y="122" font-size="12" fill="#6f6f6f" text-anchor="middle">−60 %</text>
+<text x="32" y="170" font-size="17" font-weight="700" fill="#2e2e2e">Gemini</text>
+<text x="32" y="190" font-size="12" fill="#6f6f6f">3.361 → 1.520 tokens</text>
+<path d="M170,156 h533.6 a5,5 0 0 1 5,5 v18 a5,5 0 0 1 -5,5 h-533.6 z" fill="#c93a36"/>
+<text x="718.6" y="179" font-size="18" font-weight="800" fill="#2e2e2e">−55 %</text>
+<text x="32" y="244" font-size="17" font-weight="700" fill="#2e2e2e">Claude</text>
+<text x="32" y="264" font-size="12" fill="#6f6f6f">3.904 → 2.539 tokens</text>
+<path d="M170,230 h338.8 a5,5 0 0 1 5,5 v18 a5,5 0 0 1 -5,5 h-338.8 z" fill="#c93a36"/>
+<text x="523.8" y="253" font-size="18" font-weight="800" fill="#2e2e2e">−35 %</text>
+<text x="32" y="318" font-size="17" font-weight="700" fill="#2e2e2e">ChatGPT</text>
+<text x="32" y="338" font-size="12" fill="#6f6f6f">3.449 → 2.636 tokens</text>
+<path d="M170,304 h226.8 a5,5 0 0 1 5,5 v18 a5,5 0 0 1 -5,5 h-226.8 z" fill="#c93a36"/>
+<text x="411.8" y="327" font-size="18" font-weight="800" fill="#2e2e2e">−24 %</text>
+<text x="32" y="420" font-size="12" fill="#6f6f6f">Tokenizador o200k_base. Gemini y ChatGPT: un chat nuevo, primero normal y luego con prompts/salida.md. Claude: sesiones separadas.</text></svg>

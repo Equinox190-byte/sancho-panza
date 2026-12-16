@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 730" width="1000" height="730" font-family="Manrope, 'Segoe UI', system-ui, -apple-system, sans-serif" role="img" aria-label="The Sancho Panza benefit">
+<rect width="1000" height="730" fill="#ffffff"/>
+<text x="32" y="50" font-family="Poppins, 'Segoe UI', system-ui, sans-serif" font-size="26" font-weight="700" fill="#2e2e2e">The Sancho Panza benefit</text>
+<text x="32" y="80" font-size="15" fill="#6f6f6f">Tokens saved by clear Spanish versus normal Spanish. Longer = bigger saving.</text>
+<line x1="330.0" y1="135" x2="330.0" y2="655" stroke="#e7e0d3"/>
+<text x="330.0" y="128" font-size="12" fill="#6f6f6f" text-anchor="middle">0</text>
+<line x1="437.5" y1="135" x2="437.5" y2="655" stroke="#e7e0d3"/>
+<text x="437.5" y="128" font-size="12" fill="#6f6f6f" text-anchor="middle">−10 %</text>
+<line x1="545.0" y1="135" x2="545.0" y2="655" stroke="#e7e0d3"/>
+<text x="545.0" y="128" font-size="12" fill="#6f6f6f" text-anchor="middle">−20 %</text>
+<line x1="652.5" y1="135" x2="652.5" y2="655" stroke="#e7e0d3"/>
+<text x="652.5" y="128" font-size="12" fill="#6f6f6f" text-anchor="middle">−30 %</text>
+<line x1="760.0" y1="135" x2="760.0" y2="655" stroke="#e7e0d3"/>
+<text x="760.0" y="128" font-size="12" fill="#6f6f6f" text-anchor="middle">−40 %</text>
+<text x="32" y="170" font-size="13" font-weight="800" fill="#6f6f6f" letter-spacing="1">OUTPUT · what the model answers</text>
+<rect x="20" y="184" width="960" height="70" rx="12" fill="#faf2e5"/>
+<text x="32" y="207" font-size="15" font-weight="700" fill="#2e2e2e">Model answers</text>
+<text x="32" y="226" font-size="12" fill="#6f6f6f">10 business questions</text>
+<text x="32" y="242" font-size="12" fill="#6f6f6f">covers 95 % of essentials (vs 91 %)</text>
+<path d="M330,196 h371.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-371.9 z" fill="#c93a36"/>
+<text x="713.9" y="212" font-size="15" font-weight="800" fill="#2e2e2e">−35 %</text>
+<text x="968" y="212" font-size="13" font-weight="600" fill="#6f6f6f" text-anchor="end">−37 % vs normal English</text>
+<text x="32" y="282" font-size="13" font-weight="800" fill="#6f6f6f" letter-spacing="1">INPUT · what you send the model</text>
+<text x="32" y="319" font-size="15" font-weight="700" fill="#2e2e2e">Corporate prompts &amp; SOPs</text>
+<text x="32" y="338" font-size="12" fill="#6f6f6f">3 author texts</text>
+<path d="M330,308 h411.3 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-411.3 z" fill="#c93a36"/>
+<text x="753.3" y="324" font-size="15" font-weight="800" fill="#2e2e2e">−39 %</text>
+<text x="968" y="324" font-size="13" font-weight="600" fill="#6f6f6f" text-anchor="end">−23 % vs normal English</text>
+<text x="32" y="377" font-size="15" font-weight="700" fill="#2e2e2e">Kubernetes docs</text>
+<text x="32" y="396" font-size="12" fill="#6f6f6f">official translation</text>
+<path d="M330,366 h52.7 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-52.7 z" fill="#f59b97"/>
+<text x="394.7" y="382" font-size="15" font-weight="800" fill="#2e2e2e">−5 %</text>
+<text x="968" y="382" font-size="13" font-weight="600" fill="#6f6f6f" text-anchor="end">+7 % vs normal English</text>
+<text x="32" y="435" font-size="15" font-weight="700" fill="#2e2e2e">Human Rights (UN)</text>
+<text x="32" y="454" font-size="12" fill="#6f6f6f">Universal Declaration, official translation</text>
+<path d="M330,424 h55.1 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-55.1 z" fill="#f59b97"/>
+<text x="397.1" y="440" font-size="15" font-weight="800" fill="#2e2e2e">−6 %</text>
+<text x="968" y="440" font-size="13" font-weight="600" fill="#6f6f6f" text-anchor="end">+14 % vs normal English</text>
+<text x="32" y="493" font-size="15" font-weight="700" fill="#2e2e2e">Python manual</text>
+<text x="32" y="512" font-size="12" fill="#6f6f6f">human translation</text>
+<path d="M330,482 h49.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-49.0 z" fill="#f59b97"/>
+<text x="391.0" y="498" font-size="15" font-weight="800" fill="#2e2e2e">−5 %</text>
+<text x="968" y="498" font-size="13" font-weight="600" fill="#6f6f6f" text-anchor="end">+5 % vs normal English</text>
+<text x="32" y="551" font-size="15" font-weight="700" fill="#2e2e2e">Voice-assistant commands</text>
+<text x="32" y="570" font-size="12" fill="#6f6f6f">Amazon MASSIVE</text>
+<path d="M330,540 h51.8 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-51.8 z" fill="#f59b97"/>
+<text x="393.8" y="556" font-size="15" font-weight="800" fill="#2e2e2e">−5 %</text>
+<text x="968" y="556" font-size="13" font-weight="600" fill="#6f6f6f" text-anchor="end">+6 % vs normal English</text>
+<text x="32" y="609" font-size="15" font-weight="700" fill="#2e2e2e">Generative AI course</text>
+<text x="32" y="628" font-size="12" fill="#6f6f6f">machine translation</text>
+<path d="M330,598 h27.6 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-27.6 z" fill="#f59b97"/>
+<text x="369.6" y="614" font-size="15" font-weight="800" fill="#2e2e2e">−3 %</text>
+<text x="968" y="614" font-size="13" font-weight="600" fill="#6f6f6f" text-anchor="end">+13 % vs normal English</text>
+<text x="32" y="696" font-size="12" fill="#6f6f6f">Tokenizer o200k_base (OpenAI). Rewrites and answers produced by fresh model sessions that only had the skill or the prompt.</text>
+<text x="32" y="715" font-size="12" fill="#6f6f6f">Output tokens usually cost several times more than input tokens. Claude and Gemini may give different numbers.</text>
+</svg>

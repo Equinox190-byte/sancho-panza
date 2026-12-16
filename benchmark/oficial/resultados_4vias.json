@@ -1,0 +1,49 @@
+{
+ "tokenizer": "o200k_base (gpt-tokenizer 4.1.2)",
+ "date": "2026-12-16",
+ "columns": [
+  "en_normal",
+  "en_ste_80",
+  "es_normal",
+  "es_claro"
+ ],
+ "note": "Token counts per text set. en_ste_80 written with the ste-explain skill; es_claro written with skill/sancho-panza by a fresh model session.",
+ "sets": {
+  "autor": [
+   220,
+   174,
+   277,
+   170
+  ],
+  "udhr": [
+   1630,
+   1718,
+   1963,
+   1855
+  ],
+  "k8s": [
+   2008,
+   2095,
+   2258,
+   2139
+  ],
+  "python": [
+   2691,
+   2725,
+   2983,
+   2836
+  ],
+  "genai": [
+   6550,
+   6801,
+   7609,
+   7385
+  ],
+  "massive": [
+   1270,
+   1276,
+   1426,
+   1352
+  ]
+ }
+}

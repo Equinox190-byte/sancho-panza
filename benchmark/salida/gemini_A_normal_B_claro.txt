@@ -1,0 +1,273 @@
+### A1
+
+¡Qué excelente pregunta! Conocer el punto de equilibrio es fundamental para la salud financiera de cualquier negocio, especialmente en la repostería, donde los ingredientes y los costos fijos pueden variar bastante. En términos sencillos, el punto de equilibrio es la cantidad exacta de productos que debes vender al mes para cubrir todos tus gastos, sin ganar ni perder dinero. A partir de esa unidad adicional que vendas, todo es ganancia neta.
+
+Para calcularlo, sigue estos pasos:
+
+1. **Suma tus costos fijos mensuales:** Son los gastos que pagas sí o sí, vendas mucho o nada. Por ejemplo: alquiler del local, servicios básicos (agua, luz, gas, internet), sueldos fijos, permisos o suscripciones de software.
+2. **Calcula el costo variable unitario:** Es lo que te cuesta producir *un solo* producto (por ejemplo, una torta o una docena de cupcakes). Incluye harina, azúcar, huevos, empaque, etiqueta y gas proporcional.
+3. **Define tu precio de venta unitario:** Es el precio al que vendes ese producto al cliente.
+4. **Aplica la fórmula:** Divide tus costos fijos totales entre la diferencia de tu precio de venta menos el costo variable unitario (esto se llama margen de contribución). La fórmula es: **Punto de equilibrio (en unidades) = Costos fijos totales / (Precio de venta − Costo variable unitario)**.
+
+Por ejemplo, si tus costos fijos son $1,000, vender cada torta te genera $25 y hacerla te cuesta $10, tu margen es $15. Divides $1,000 entre $15 y obtienes 66.6, lo que significa que necesitas vender **67 tortas al mes** para cubrir todos tus gastos. Si vendes varios productos diferentes, puedes usar un promedio ponderado o calcularlo en dólares en lugar de unidades. ¡Si quieres, dime tus números y lo calculamos juntos!
+
+### A2
+
+Un **SOP** (*Standard Operating Procedure* o Procedimiento Operativo Estándar) es un documento sencillo que explica paso a paso cómo hacer una tarea repetitiva de tu negocio. Su objetivo es que cualquier persona de tu equipo (o tú mismo en un día ocupado) atienda los pedidos de la misma forma, sin olvidar detalles ni cometer errores.
+
+Para escribir un SOP para atender pedidos por WhatsApp, te recomiendo estructurarlo así:
+
+1. **Define el objetivo y responsable:** Escribe en una línea para qué sirve (ej. "Recibir, confirmar y registrar pedidos de clientes por WhatsApp") y quién lo ejecuta.
+2. **Lista las herramientas necesarias:** WhatsApp Business, catálogo actualizado, hoja de cálculo o libreta de pedidos, y datos bancarios para transferencias.
+3. **Detalla los pasos en orden cronológico:**
+* Saluda al cliente y envía el menú o enlace al catálogo.
+* Confirma producto, cantidad, personalización y fecha/hora de entrega.
+* Envía el monto total (incluyendo costo de envío) y las opciones de pago.
+* Solicita el comprobante de pago o seña para apartar el pedido.
+* Registra el pedido en el sistema o calendario de producción.
+* Envía el mensaje de confirmación con el número de pedido y tiempo estimado.
+
+
+4. **Incluye respuestas rápidas:** Agrega plantillas de texto para preguntas frecuentes (horarios, métodos de pago, política de cancelación).
+5. **Define qué hacer en casos especiales:** Explica cómo actuar si el cliente no paga a tiempo, pide un cambio de último minuto o reclama un retraso.
+
+Una vez listo, compártelo con tu equipo y actualízalo cada vez que notes un error frecuente o un cuello de botella. ¡Es una herramienta que te ahorrará muchísimo tiempo!
+
+### A3
+
+Firmar un contrato de alquiler comercial es una de las decisiones más importantes para tu negocio, porque suele implicar compromisos de varios años y montos altos. Antes de estampar tu firma, es clave que revises cada cláusula con calma (e idealmente con un abogado de tu país).
+
+Estos son los puntos esenciales que debes verificar:
+
+* **Canon de alquiler y ajustes anuales:** Confirma el monto mensual exacto, la moneda, la fecha límite de pago, las multas por mora y qué porcentaje o índice se usará para aumentar la renta cada año.
+* **Depósito de garantía y gastos adicionales:** Revisa cuántos meses de depósito piden, bajo qué condiciones te los devuelven y quién paga el mantenimiento del edificio, impuestos municipales, agua, luz y seguridad.
+* **Duración y renovación:** Verifica el plazo del contrato, si existe renovación automática y cuánto tiempo antes debes avisar si decides no renovar.
+* **Uso de suelo y permisos:** Asegúrate de que el local permita legalmente la actividad comercial de tu negocio antes de firmar.
+* **Adecuaciones y mejoras:** Pregunta si tienes permiso para remodelar, poner letreros o instalar equipos, y qué pasa con esas mejoras al terminar el contrato.
+* **Terminación anticipada y subarriendo:** Revisa si hay penalizaciones por salirte antes de tiempo y si te permiten subarrendar o traspasar el local.
+* **Estado del local:** Haz un inventario fotográfico detallado al recibir las llaves (paredes, tuberías, electricidad, aire acondicionado) para evitar cobros injustos al final.
+
+Tomarte unos días para revisar estos detalles puede ahorrarte miles de dólares y muchos dolores de cabeza en el futuro.
+
+### A4
+
+Configurar una respuesta automática en Gmail es muy sencillo y te permite avisar a tus clientes y proveedores que estás fuera, sin dejar correos sin respuesta.
+
+Sigue estos pasos desde tu computadora:
+
+1. Abre **Gmail** y haz clic en el ícono de **Configuración** (el engranaje) en la esquina superior derecha.
+2. Selecciona **Ver toda la configuración**.
+3. En la pestaña **General**, baja hasta la sección **Respuesta automática**.
+4. Marca la opción **Respuesta automática activada**.
+5. Elige el **Primer día** y, opcionalmente, el **Último día** en que estarás ausente.
+6. Escribe el **Asunto** (por ejemplo: "Fuera de la oficina hasta el 25 de diciembre") y el **Mensaje**. Te recomiendo incluir la fecha de regreso y el contacto de alguien que pueda atender urgencias.
+7. Si prefieres no responder a correos promocionales o desconocidos, marca la casilla **Enviar respuesta solo a personas que estén en mis contactos**.
+8. Baja hasta el final de la página y haz clic en **Guardar cambios**.
+
+¡Listo! Desde tu celular puedes hacer algo muy similar en la app de Gmail: entra al menú (tres líneas) > **Configuración** > selecciona tu cuenta > **Respuesta automática**. ¡Disfruta tus vacaciones!
+
+### A5
+
+Cobrar facturas vencidas es una situación incómoda, pero es indispensable para mantener el flujo de caja de tu negocio. La clave está en ser firme, profesional y empático, asumiendo siempre que el retraso pudo ser un descuido administrativo y no mala fe.
+
+Aquí tienes varios consejos prácticos:
+
+* **Actúa rápido pero con tacto:** Apenas venza la factura, envía un recordatorio amable por correo o WhatsApp adjuntando de nuevo la factura y los datos de pago. A veces simplemente se les pasó la fecha.
+* **Usa un tono profesional y neutro:** Evita frases acusatorias o emocionales. Usa mensajes claros como: *"Hola [Nombre], te comparto un recordatorio de la factura #123 por $X que venció el [fecha]. ¿Podrías confirmarme cuándo tienen programado el pago?"*
+* **Escala gradualmente:** Si no responden al primer mensaje, espera unos días y haz una llamada breve. Una conversación directa suele ser más efectiva que varios correos y permite detectar si hubo algún problema con el servicio o el presupuesto del cliente.
+* **Ofrece soluciones si hay un problema de liquidez:** Si el cliente te dice que está pasando por un mal momento, pueden acordar un plan de pagos en cuotas con fechas claras y por escrito.
+* **Prevén futuros atrasos:** Para próximos trabajos, pide un anticipo, ofrece un pequeño descuento por pronto pago o establece en el contrato/cotización las condiciones de mora.
+
+Recuerda que un buen cliente entiende que tu negocio también tiene obligaciones que cubrir. Cobrar de forma ordenada demuestra profesionalismo.
+
+### A6
+
+La **autenticación en dos pasos** (también llamada 2FA o verificación en dos pasos) es una capa adicional de seguridad para tus cuentas en línea. Normalmente solo entras con tu correo y contraseña; con el 2FA, después de poner la contraseña, el sistema te pide un segundo dato que solo tú tienes, como un código temporal en tu celular, una app autenticadora o una huella digital.
+
+Para una pequeña empresa, activarla es crucial por varias razones:
+
+* **Protege contra contraseñas robadas:** Si un ciberdelincuente adivina o filtra tu contraseña, igual no podrá entrar a tu cuenta sin ese segundo factor.
+* **Cuida tu dinero y reputación:** Evita que roben accesos a tu banca en línea, correo comercial, WhatsApp Business, redes sociales o sistemas de facturación.
+* **Cuesta cero dinero y muy poco tiempo:** Activarlo toma menos de cinco minutos por cuenta y previene pérdidas económicas y problemas graves con los datos de tus clientes.
+
+Mi recomendación es que actives primero el 2FA en tu **correo principal**, tu **banca en línea**, tus **redes sociales** y tus **herramientas en la nube** (Google Drive, OneDrive, etc.), y que uses una app autenticadora (como Google Authenticator o Authy) en lugar de SMS siempre que sea posible, ya que es más segura.
+
+### A7
+
+Organizar el inventario de una tienda pequeña de ropa no requiere un sistema caro al principio, pero sí mucho orden y consistencia. El objetivo es saber exactamente qué tienes, qué se vende más rápido y cuándo te toca reponer tallas.
+
+Puedes organizarlo siguiendo estos pasos:
+
+1. **Clasifica por categorías:** Divide la ropa en grupos claros (por ejemplo: camisetas, pantalones, vestidos, accesorios).
+2. **Crea un código único (SKU) para cada variante:** No cuentes "camiseta negra" en general; separa por talla y color. Por ejemplo: `CAM-NEG-S`, `CAM-NEG-M`, `CAM-NEG-L`.
+3. **Etiqueta físicamente cada prenda:** Usa etiquetas con el SKU y el precio para evitar confusiones al cobrar o al hacer conteos.
+4. **Usa una hoja de cálculo o sistema básico:** Registra cada SKU con columnas para descripción, proveedor, costo, precio de venta, stock inicial, entradas, salidas y stock actual.
+5. **Define tu stock mínimo:** Establece una alerta para saber cuántas unidades mínimas de cada prenda básica debes tener antes de volver a pedir.
+6. **Haz conteos físicos periódicos:** Realiza un conteo rápido semanal de los productos más vendidos y un inventario general una vez al mes para detectar pérdidas o errores.
+
+Con el tiempo, esto también te permitirá identificar las prendas que no se mueven para hacer promociones y liberar efectivo.
+
+### A8
+
+Entender la diferencia entre un empleado y un contratista independiente es fundamental para cumplir con las leyes laborales de tu país y evitar multas o demandas costosas.
+
+En general, la diferencia radica en **cuánto control tienes sobre el trabajo** y **cómo es la relación**:
+
+* **Empleado (en relación de dependencia):** Trabaja bajo tu dirección directa. Tú defines su horario, el lugar de trabajo, las herramientas que usa y cómo debe hacer sus tareas. Recibe un salario fijo periódico, suele trabajar de forma exclusiva o continua, y la empresa debe cubrir beneficios de ley (seguridad social, vacaciones, aguinaldo/décimo, liquidación, etc., según el país).
+* **Contratista independiente (freelancer o servicios profesionales):** Es un trabajador autónomo que te vende un resultado o servicio específico. Tiene control sobre cómo, cuándo y dónde hace el trabajo, usa sus propias herramientas, puede atender a otros clientes y te emite una factura por sus honorarios. No recibe beneficios laborales tradicionales.
+
+**Un error muy común** es contratar a alguien como "servicios profesionales" cuando en la práctica cumple horario fijo y recibe órdenes diarias como un empleado. Las autoridades laborales suelen fijarse en la realidad de la relación, no en lo que diga el contrato. Si tienes dudas con un puesto específico, consulta con un abogado laboral local.
+
+### A9
+
+Un buen *prompt* (instrucción) para que una IA redacte correos de ventas debe darle contexto claro, porque si solo le pides *"escribe un correo de ventas"*, el resultado sonará genérico y robótico.
+
+Para obtener un correo natural y efectivo, incluye estos 5 elementos en tu prompt:
+
+1. **Rol y objetivo:** Dile quién es y qué quieres lograr (ej. *"Actúa como asesor comercial y redacta un correo breve para conseguir una llamada de 15 minutos"*).
+2. **Público objetivo:** Describe a tu cliente ideal y su problema principal (ej. *"Dueños de restaurantes pequeños en Costa Rica que pierden tiempo haciendo inventarios a mano"*).
+3. **Tu oferta y beneficio:** Explica qué vendes y qué resultado concreto obtiene el cliente.
+4. **Tono y longitud:** Pide un tono específico (cercano, profesional, directo) y un límite de palabras (ej. *"Máximo 120 palabras, sin frases cliché ni exageraciones"*).
+5. **Llamado a la acción (CTA):** Define el siguiente paso exacto (ej. *"Responder 'sí' para enviarle horarios disponibles"*).
+
+**Ejemplo de prompt:**
+*"Escribe un correo de ventas de máximo 120 palabras para dueños de cafeterías. Ofrece nuestro servicio de café en grano recién tostado con entrega semanal. Tono cercano y directo, sin palabras exageradas. Termina invitándolos a pedir una muestra gratis respondiendo este correo."*
+
+Después de que te dé la primera versión, siempre revísala y ajústala con tu voz antes de enviarla.
+
+### A10
+
+Hacer respaldos (*backups*) de forma regular protege tu negocio contra daños del disco duro, robos o virus como el *ransomware*. La regla de oro en informática es la **3-2-1**: tener 3 copias de tus datos, en 2 medios distintos, con 1 copia fuera de la oficina (en la nube).
+
+Estos son los pasos para empezar hoy:
+
+1. **Identifica tus archivos críticos:** Reúne en una sola carpeta principal lo indispensable: facturas, contratos, contabilidad, bases de datos de clientes, catálogos y contraseñas exportadas.
+2. **Haz un respaldo en la nube:** Sube esa carpeta a un servicio confiable como Google Drive, OneDrive o Dropbox. Si activas la sincronización automática de escritorio, cada cambio se guardará solo.
+3. **Haz una copia en un disco duro externo:** Conecta un disco externo o USB de buena capacidad, copia tus carpetas importantes y luego **desconéctalo** y guárdalo en un lugar seguro (esto lo protege de virus que cifran archivos conectados).
+4. **Programa una rutina:** Haz el respaldo en la nube de forma continua y actualiza el disco externo una vez por semana o cada quincena.
+5. **Verifica que funcione:** De vez en cuando, abre algunos archivos desde la nube y desde el disco externo para asegurarte de que no están dañados y que puedes recuperarlos sin problema.
+
+Un respaldo que no se prueba puede fallar justo cuando más lo necesitas, así que dedica unos minutos al mes a comprobarlo.
+
+---
+
+### B1
+
+El punto de equilibrio es la cantidad de productos que debes vender al mes para cubrir todos tus gastos sin ganar ni perder.
+
+1. Suma tus costos fijos mensuales (alquiler, servicios básicos, sueldos fijos, permisos).
+2. Calcula el costo variable de una unidad (ingredientes, empaque, etiqueta).
+3. Define el precio de venta de esa unidad.
+4. Aplica la fórmula: `Costos fijos ÷ (Precio de venta − Costo variable)`.
+
+Ejemplo: si tus costos fijos son $1,000, vendes cada torta en $25 y te cuesta $10 hacerla, divides `1,000 ÷ 15 = 66.6`. Debes vender 67 tortas al mes para cubrir gastos. Si vendes varios productos distintos, calcúlalo en dinero o con un promedio ponderado.
+
+### B2
+
+Un SOP (Procedimiento Operativo Estándar) es un documento con los pasos exactos para ejecutar una tarea repetitiva siempre igual.
+
+Para crear uno de pedidos por WhatsApp:
+
+1. Escribe el objetivo y quién ejecuta la tarea.
+2. Lista las herramientas: WhatsApp Business, catálogo, registro de pedidos y datos de pago.
+3. Redacta los pasos en orden:
+* Saluda y envía el menú o catálogo.
+* Confirma producto, cantidad, personalización y fecha de entrega.
+* Envía el total con envío y los métodos de pago.
+* Pide el comprobante de pago o seña.
+* Registra el pedido en el sistema o calendario.
+* Confirma al cliente con número de pedido y tiempo estimado.
+
+
+4. Añade plantillas de respuestas rápidas para dudas frecuentes.
+5. Define cómo resolver casos especiales (falta de pago, cambios o retrasos).
+
+### B3
+
+Antes de firmar un contrato comercial, revisa estos puntos:
+
+* **Alquiler y ajustes:** monto, moneda, fecha límite, multas por mora y porcentaje de aumento anual.
+* **Depósito y gastos extra:** meses de depósito, reglas de devolución y quién paga mantenimiento, impuestos y servicios.
+* **Plazo y renovación:** duración, renovación automática y preaviso para no renovar.
+* **Uso de suelo:** confirma que la ley permite tu actividad comercial en ese local.
+* **Adecuaciones:** permisos para remodelar o poner rótulos, y quién se queda con las mejoras.
+* **Salida anticipada y subarriendo:** penalizaciones por irte antes y si puedes traspasar el local.
+* **Estado físico:** haz fotos y un inventario detallado al recibir las llaves.
+
+**Consulta a un abogado local antes de firmar.**
+
+### B4
+
+Para activar la respuesta automática en Gmail desde computadora:
+
+1. Abre Gmail y pulsa el engranaje de **Configuración**.
+2. Pulsa **Ver toda la configuración**.
+3. En la pestaña **General**, baja hasta **Respuesta automática**.
+4. Marca **Respuesta automática activada**.
+5. Elige el **Primer día** y, si quieres, el **Último día**.
+6. Escribe el asunto y el mensaje con tu fecha de regreso y un contacto de emergencia.
+7. Marca **Enviar respuesta solo a personas que estén en mis contactos** si no quieres responder a desconocidos.
+8. Pulsa **Guardar cambios**.
+
+### B5
+
+* Cobra appena venza la factura: envía un recordatorio amable por correo o WhatsApp con la factura adjunta y los datos de pago.
+* Usa un tono neutro y directo: *"La factura #123 por $X venció el [fecha]. ¿Cuándo tienen programado el pago?"*
+* Si no responden en unos días, llama directamente para confirmar que no hubo un problema con el servicio o el presupuesto.
+* Si el cliente tiene problemas de liquidez, acuerda un plan de pagos en cuotas por escrito.
+* Para futuros trabajos, exige un anticipo o deja por escrito las condiciones de mora en la cotización.
+
+### B6
+
+La autenticación en dos pasos (2FA) añade una segunda llave después de la contraseña: un código temporal en tu celular, una app autenticadora o una huella.
+
+Actívala para:
+
+* Impedir accesos si alguien roba o filtra tu contraseña.
+* Proteger banca en línea, correo comercial, WhatsApp Business, redes sociales y facturación.
+* Evitar pérdidas de dinero o robo de datos de clientes sin costo adicional.
+
+**Usa una app autenticadora en lugar de SMS siempre que puedas.**
+
+### B7
+
+1. Separa la ropa por categorías (camisetas, pantalones, vestidos, accesorios).
+2. Asigna un código único (SKU) a cada combinación de prenda, talla y color (ejemplo: `CAM-NEG-M`).
+3. Etiqueta cada prenda con su SKU y precio.
+4. Registra en una hoja de cálculo: SKU, descripción, proveedor, costo, precio de venta, entradas, salidas y stock actual.
+5. Define un stock mínimo para saber cuándo reponer cada prenda básica.
+6. Cuenta los productos más vendidos cada semana y haz un conteo total al mes.
+
+### B8
+
+La diferencia radica en el control y la relación laboral:
+
+* **Empleado:** cumple el horario que defines, usa tus herramientas y recibe órdenes directas. Cobra un salario fijo y tiene derecho a beneficios de ley (seguridad social, vacaciones, aguinaldo y liquidación según el país).
+* **Contratista independiente:** entrega un resultado pactado, decide cómo y cuándo trabajar, usa sus propias herramientas, puede tener otros clientes y factura por honorarios sin beneficios laborales.
+
+**Si alguien cumple horario fijo y recibe órdenes diarias, la ley puede considerarlo empleado aunque firme como contratista.**
+
+### B9
+
+Un buen prompt para correos de ventas incluye 5 datos:
+
+1. **Rol y meta:** quién es la IA y qué quieres lograr (ejemplo: agendar una llamada).
+2. **Público y problema:** quién leerá el correo y qué problema tiene.
+3. **Oferta:** qué vendes y el beneficio concreto.
+4. **Tono y largo:** estilo (cercano, directo) y límite de palabras (ejemplo: máximo 120).
+5. **Llamado a la acción:** el siguiente paso exacto.
+
+Ejemplo: *"Escribe un correo de máximo 120 palabras para dueños de cafeterías. Ofrece café recién tostado con entrega semanal. Tono cercano y directo, sin exageraciones. Pide que respondan para recibir una muestra gratis."*
+
+**Revisa y ajusta el texto antes de enviarlo.**
+
+### B10
+
+Aplica la regla 3-2-1: 3 copias, en 2 medios distintos, con 1 fuera de la oficina.
+
+1. Reúne tus archivos críticos en una sola carpeta (facturas, contratos, contabilidad, clientes y catálogos).
+2. Sube y sincroniza esa carpeta en la nube (Google Drive, OneDrive o Dropbox).
+3. Copia la carpeta en un disco duro externo.
+4. **Desconecta el disco externo al terminar para protegerlo de virus.**
+5. Actualiza el disco externo cada semana o quincena.
+6. Abre algunos archivos desde la nube y el disco cada mes para comprobar que funcionan.

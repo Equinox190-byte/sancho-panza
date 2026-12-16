@@ -1,0 +1,1 @@
+It is important that, before proceeding to upload the files to the system, the user makes sure that all of the documents have been duly reviewed and approved by the person responsible for the corresponding area. In the event that any inconsistency is detected, the support team must be notified immediately so that it can carry out any corrections that may be necessary.

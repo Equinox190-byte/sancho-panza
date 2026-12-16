@@ -1,0 +1,61 @@
+{
+ "tokenizer": "o200k_base",
+ "date": "2026-12-16",
+ "unit": "tokens per answer, Q1..Q10",
+ "keys": {
+  "en": "normal English",
+  "es": "normal Spanish",
+  "cl": "clear Spanish, one-line prompt",
+  "cl2": "clear Spanish, prompts/salida.md"
+ },
+ "answers": {
+  "en": [
+   436,
+   482,
+   423,
+   342,
+   363,
+   369,
+   422,
+   342,
+   445,
+   407
+  ],
+  "es": [
+   396,
+   498,
+   424,
+   334,
+   393,
+   351,
+   409,
+   324,
+   390,
+   385
+  ],
+  "cl": [
+   354,
+   443,
+   397,
+   385,
+   435,
+   362,
+   390,
+   288,
+   406,
+   406
+  ],
+  "cl2": [
+   249,
+   325,
+   303,
+   220,
+   258,
+   218,
+   234,
+   200,
+   290,
+   242
+  ]
+ }
+}
